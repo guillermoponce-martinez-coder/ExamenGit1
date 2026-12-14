@@ -5,3 +5,4 @@ Cerveza
 Manzanas
 Patatas fritas
 Aceite
+pescado
