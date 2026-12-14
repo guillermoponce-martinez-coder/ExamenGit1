@@ -6,3 +6,6 @@ Manzanas
 Patatas fritas
 Aceite
 pescado
+agua
+pan
+
